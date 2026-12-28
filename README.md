@@ -11,4 +11,4 @@
 ## معلومات
 
 - Package: `org.sakinah.app`
-- Latest version: 1.1.4
+- Latest version: 1.1.5
